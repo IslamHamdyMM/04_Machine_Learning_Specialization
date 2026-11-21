@@ -1,0 +1,6 @@
+NumPy Documentation including a basic introduction:
+https://numpy.org/doc/stable/
+
+A challenging feature topic: 
+https://numpy.org/doc/stable/user/basics.broadcasting.html
+
