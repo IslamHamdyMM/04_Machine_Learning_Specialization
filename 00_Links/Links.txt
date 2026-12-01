@@ -4,3 +4,5 @@ https://numpy.org/doc/stable/
 A challenging feature topic: 
 https://numpy.org/doc/stable/user/basics.broadcasting.html
 
+There is an open-source, commercially usable machine learning toolkit called scikit-learn. This toolkit contains implementations of many of the algorithms that you will work with in this course:
+https://scikit-learn.org/stable/index.html
